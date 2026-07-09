@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio của Lê Duy Khánh - Chuyên gia Quản lý Dự án & Phát triển với 5+ năm kinh nghiệm">
+    <title>Lê Duy Khánh - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">LDK</div>
+            <ul class="nav-links">
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#skills">Kỹ năng</a></li>
+                <li><a href="#tools">Công cụ</a></li>
+                <li><a href="#schedule">Lịch trình</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav-overlay" id="mobileOverlay"></div>
+    <div class="mobile-nav-drawer" id="mobileDrawer">
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#skills">Kỹ năng</a>
+        <a href="#tools">Công cụ</a>
+        <a href="#schedule">Lịch trình</a>
+        <a href="#contact">Liên hệ</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="floating-shape"></div>
+        <div class="hero-content">
+            <div class="avatar">
+                <i class="fas fa-user"></i>
+            </div>
+            <h1>Lê Duy Khánh</h1>
+            <p class="subtitle">Chuyên gia Quản lý Dự án & Phát triển</p>
+            <p class="info">25 tuổi | 5+ năm kinh nghiệm</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Về Tôi</h2>
+            <p class="section-subtitle">Tìm hiểu thêm về tôi và hành trình của tôi</p>
+            <div class="about-content">
+                <div class="about-text fade-in">
+                    <h3>Xin chào, tôi là Khánh!</h3>
+                    <p>Tôi là một chuyên gia quản lý dự án và phát triển với hơn 5 năm kinh nghiệm trong việc xây dựng và quản lý các dự án công nghệ. Với niềm đam mê về công nghệ và quản lý, tôi luôn tìm cách tối ưu hóa quy trình làm việc và nâng cao hiệu quả.</p>
+                    <p>Tôi tin rằng việc quản lý thời gian hiệu quả là chìa khóa thành công. Vì vậy, tôi luôn sử dụng các công cụ quản lý thời gian và lập kế hoạch chi tiết để đảm bảo mọi dự án được hoàn thành đúng hạn và đạt chất lượng cao.</p>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-birthday-cake"></i>
+                            <div>
+                                <h4>Tuổi</h4>
+                                <p>25 tuổi</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-briefcase"></i>
+                            <div>
+                                <h4>Nghề nghiệp</h4>
+                                <p>Project Manager</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Địa điểm</h4>
+                                <p>Hà Nội, Việt Nam</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Học vấn</h4>
+                                <p>Đại học Công nghệ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image fade-in">
+                    <div style="position: relative; z-index: 1; text-align: center;">
+                        <i class="fas fa-rocket" style="font-size: 4rem;"></i>
+                        <p style="margin-top: 1rem;">Đam mê & Sáng tạo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Kỹ Năng</h2>
+            <p class="section-subtitle">Những kỹ năng và chuyên môn của tôi</p>
+            <div class="skills-grid">
+                <div class="skill-category fade-in">
+                    <h3><i class="fas fa-code"></i> Kỹ thuật</h3>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>JavaScript</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Python</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>React</span><span>88%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Node.js</span><span>82%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 82%"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3><i class="fas fa-project-diagram"></i> Quản lý</h3>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Quản lý Dự án</span><span>95%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Agile/Scrum</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Quản lý Nhóm</span><span>88%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Lập kế hoạch</span><span>92%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <h3><i class="fas fa-tools"></i> Khác</h3>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Giao tiếp</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Giải quyết Vấn đề</span><span>93%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 93%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Lãnh đạo</span><span>87%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 87%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name"><span>Quản lý Thời gian</span><span>95%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="tools" id="tools">
+        <div class="container">
+            <h2 class="section-title">Công Cụ Quản Lý Thời Gian</h2>
+            <p class="section-subtitle">Những công cụ tôi sử dụng để tối ưu hóa công việc</p>
+            <div class="tools-grid">
+                <div class="tool-card fade-in" data-tool="calendar" style="cursor: pointer;">
+                    <div class="tool-icon"><i class="fas fa-calendar-alt"></i></div>
+                    <h4>Google Calendar</h4>
+                    <p>Lập lịch và quản lý thời gian biểu hàng ngày</p>
+                </div>
+                <div class="tool-card fade-in" data-tool="todo" style="cursor: pointer;">
+                    <div class="tool-icon"><i class="fas fa-tasks"></i></div>
+                    <h4>Trello</h4>
+                    <p>Quản lý công việc và dự án theo Kanban</p>
+                </div>
+                <div class="tool-card fade-in" data-tool="notes" style="cursor: pointer;">
+                    <div class="tool-icon"><i class="fas fa-clock"></i></div>
+                    <h4>Notion</h4>
+                    <p>Ghi chú, lập kế hoạch và quản lý kiến thức</p>
+                </div>
+                <div class="tool-card fade-in" data-tool="tracker" style="cursor: pointer;">
+                    <div class="tool-icon"><i class="fas fa-stopwatch"></i></div>
+                    <h4>RescueTime</h4>
+                    <p>Theo dõi thời gian sử dụng máy tính</p>
+                </div>
+                <div class="tool-card fade-in" data-tool="todo" style="cursor: pointer;">
+                    <div class="tool-icon"><i class="fas fa-list-check"></i></div>
+                    <h4>Asana</h4>
+                    <p>Quản lý dự án và theo dõi tiến độ</p>
+                </div>
+                <div class="tool-card fade-in" data-tool="pomodoro" style="cursor: pointer;">
+                    <div class="tool-icon"><i class="fas fa-focus"></i></div>
+                    <h4>Forest</h4>
+                    <p>Pomodoro timer để tập trung làm việc</p>
+                </div>
+                <div class="tool-card fade-in" data-tool="maps" style="cursor: pointer;">
+                    <div class="tool-icon"><i class="fas fa-route"></i></div>
+                    <h4>Google Maps</h4>
+                    <p>Lập kế hoạch đường đi và di chuyển</p>
+                </div>
+                <div class="tool-card fade-in" data-tool="notes" style="cursor: pointer;">
+                    <div class="tool-icon"><i class="fas fa-sticky-note"></i></div>
+                    <h4>Evernote</h4>
+                    <p>Ghi chú nhanh và lưu trữ thông tin</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <h2 class="section-title">Lịch Trình & Đường Đi</h2>
+            <p class="section-subtitle">Thời gian biểu và kế hoạch di chuyển của tôi</p>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="time">07:00 - 08:00</div>
+                        <h3>Buổi sáng</h3>
+                        <p>Thức dậy, tập thể dục, ăn sáng và chuẩn bị cho ngày làm việc</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="time">08:00 - 09:00</div>
+                        <h3>Di chuyển đến văn phòng</h3>
+                        <p>Đường đi: Từ nhà (Quận Cầu Giấy) → Văn phòng (Quận Hoàn Kiếm) - 30 phút bằng xe máy</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="time">09:00 - 12:00</div>
+                        <h3>Làm việc buổi sáng</h3>
+                        <p>Họp nhóm, xem xét tiến độ dự án, làm việc trên các task quan trọng</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="time">12:00 - 13:30</div>
+                        <h3>Nghỉ trưa</h3>
+                        <p>Ăn trưa và nghỉ ngơi, có thể đi bộ quanh khu vực văn phòng</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="time">13:30 - 17:30</div>
+                        <h3>Làm việc buổi chiều</h3>
+                        <p>Tiếp tục công việc, họp với khách hàng, review code và tài liệu</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="time">17:30 - 18:30</div>
+                        <h3>Di chuyển về nhà</h3>
+                        <p>Đường đi: Từ văn phòng → Nhà - 45 phút (tránh giờ cao điểm)</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="time">19:00 - 21:00</div>
+                        <h3>Buổi tối</h3>
+                        <p>Ăn tối, học tập, đọc sách hoặc làm việc cá nhân</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <div class="time">21:00 - 22:30</div>
+                        <h3>Thư giãn</h3>
+                        <p>Xem phim, nghe nhạc, dành thời gian cho gia đình</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Liên Hệ</h2>
+            <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Hãy kết nối với tôi</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item fade-in">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <a href="mailto:leduykhanh@email.com">leduykhanh@email.com</a>
+                    </div>
+                    <div class="contact-item fade-in">
+                        <i class="fas fa-phone"></i>
+                        <h4>Điện thoại</h4>
+                        <a href="tel:+84123456789">+84 123 456 789</a>
+                    </div>
+                    <div class="contact-item fade-in">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Địa chỉ</h4>
+                        <p>Cầu Giấy, Hà Nội</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="toolModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container" style="text-align: center;">
+            <div class="logo" style="margin-bottom: 1rem; display: inline-block; font-size: 1.5rem;">LDK</div>
+            <p style="opacity: 0.7; margin-bottom: 0.5rem;">Được tạo với ❤️ bởi Lê Duy Khánh</p>
+            <p style="opacity: 0.5; font-size: 0.9rem;">&copy; 2024 Lê Duy Khánh. Tất cả quyền được bảo lưu.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
